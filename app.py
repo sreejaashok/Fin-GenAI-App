@@ -10,7 +10,7 @@ from scripts.db_manager import initialize_system
 
 # --- 1. APP CONFIGURATION ---
 st.set_page_config(page_title="Financial AI Agent", layout="wide")
-
+print("Application")
 # Auto-initialize database and folders on first run
 if 'db_ready' not in st.session_state:
     initialize_system()
